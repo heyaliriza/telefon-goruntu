@@ -106,7 +106,7 @@ Tek dosyalık bir Bash betiğidir. Telefona uygulama kurmaz; scrcpy küçük sun
 |---|:---:|
 | Betik, sahte telefonlarla (13 test) | ✅ |
 | Seçenekler, scrcpy 5.2 ile | ✅ |
-| Bu sürüm, gerçek telefonla | ⏳ henüz denenmedi |
+| Gerçek telefonla (Galaxy Z Flip4) | ✅ |
 
 Testleri kendin çalıştırabilirsin, telefon gerekmez: `./tests/dene.sh`
 
