@@ -105,7 +105,7 @@ while :; do
     *)
       yok=$((yok + 1))
       if [ $yok -gt 7 ] && ioreg -p IOUSB -l -w0 2>/dev/null | grep -qiE 'SAMSUNG_Android|"USB Product Name" = "[^"]*(Android|Pixel)'; then
-        yaz "Telefon takılı ama USB hata ayıklama kapalı görünüyor. Ekranı kırıksa: docs/KIRIK-EKRAN.md"
+        yaz "Telefon takılı ama USB hata ayıklama kapalı görünüyor. Ekranı kırıksa: https://github.com/heyaliriza/telefon-goruntu/blob/main/docs/KIRIK-EKRAN.md"
       elif [ $yok -eq 1 ]; then
         yaz "Telefon bekleniyor. Kabloyu tak. (Durdurmak için Control + C)"
       fi ;;

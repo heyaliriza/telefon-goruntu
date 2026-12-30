@@ -9,7 +9,7 @@ Android'in ekran okuyucusu **TalkBack** de ekrandakileri sana sesli okur.
 > Yalnızca kendi telefonunda kullan. Ekran kilidi varsa PIN'i ya da şifreyi klavyeyle yazabilmen gerekir; bu yol kilidi aşmaz.
 
 > [!NOTE]
-> Adımlar Google'ın ve scrcpy'nin belgelerinden derlendi, baştan sona tek seferde denenmedi. Menü adları Samsung One UI içindir;
+> Adımlar Google'ın ve scrcpy'nin belgelerinden derlendi ve Galaxy Z Flip4'te denendi. Menü adları Samsung One UI içindir;
 > markaya ve sürüme göre değişebilir. Takıldığın yeri [bildirirsen](https://github.com/heyaliriza/telefon-goruntu/issues) düzeltirim.
 
 ## 1. Telefona klavye ver
