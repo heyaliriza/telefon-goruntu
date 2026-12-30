@@ -1,0 +1,13 @@
+name: Dene
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  dene:
+    name: Betik testleri
+    runs-on: macos-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - run: bash -n telefon-goruntu.command
+      - run: ./tests/dene.sh
